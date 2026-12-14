@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and older: Google's automatic backup keeps the employees, attendance,
+     pocket money, photos and settings. -->
+<full-backup-content>
+    <include domain="file" path="data/" />
+    <include domain="sharedpref" path="hazri.xml" />
+</full-backup-content>
