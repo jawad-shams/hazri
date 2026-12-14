@@ -20,7 +20,7 @@ enum class Tab { ATT, MONEY, MONTH, STAFF, SET }
 
 enum class KeyMode { ADD, PIN }
 
-data class ToastMsg(val text: String, val undo: (() -> Unit)? = null, val id: Long = System.nanoTime())
+data class ToastMsg(val text: String, val id: Long = System.nanoTime(), val undo: (() -> Unit)? = null)
 
 class EditorState(val id: String?, name: String, photo: String?, face: Int) {
     var name by mutableStateOf(name)
